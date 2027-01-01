@@ -1,0 +1,184 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 9,
+      "speaker": "Host",
+      "text": "Welcome everyone to the Small Studio Podcast, and today we discuss running a creative studio with a small team."
+    },
+    {
+      "start": 10,
+      "end": 19,
+      "speaker": "Host",
+      "text": "Our guest founded a design studio five years ago and has worked with clients across several countries."
+    },
+    {
+      "start": 20,
+      "end": 29,
+      "speaker": "Guest",
+      "text": "When we opened the studio, every designer handled sales, project management, and client communication together."
+    },
+    {
+      "start": 30,
+      "end": 39,
+      "speaker": "Host",
+      "text": "Tell us how the studio team shares responsibilities during a typical working week."
+    },
+    {
+      "start": 40,
+      "end": 49,
+      "speaker": "Guest",
+      "text": "Our studio now has separate designers and project managers, and the team meets every Monday to review work."
+    },
+    {
+      "start": 50,
+      "end": 59,
+      "speaker": "Guest",
+      "text": "That structure gives the creative team uninterrupted time to work on design projects throughout the week."
+    },
+    {
+      "start": 60,
+      "end": 69,
+      "speaker": "Host",
+      "text": "Let's talk about pricing. What is the biggest pricing mistake freelancers make?"
+    },
+    {
+      "start": 70,
+      "end": 79,
+      "speaker": "Guest",
+      "text": "Most freelancers price their work by the hour, but clients care about the business result."
+    },
+    {
+      "start": 80,
+      "end": 89,
+      "speaker": "Guest",
+      "text": "We switched to fixed project pricing and our revenue increased by 30 percent in six months."
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "speaker": "Host",
+      "text": "How did your existing clients react when you presented the new pricing?"
+    },
+    {
+      "start": 100,
+      "end": 109,
+      "speaker": "Guest",
+      "text": "We explained the scope clearly and showed clients exactly what each pricing package included."
+    },
+    {
+      "start": 110,
+      "end": 119,
+      "speaker": "Guest",
+      "text": "Clear pricing packages reduced negotiation and helped clients choose the right project budget."
+    },
+    {
+      "start": 120,
+      "end": 129,
+      "speaker": "Host",
+      "text": "Moving on to marketing. Why does repurposing podcast episodes help small businesses?"
+    },
+    {
+      "start": 130,
+      "end": 139,
+      "speaker": "Guest",
+      "text": "Here's why one podcast episode can supply weeks of marketing content for a small business."
+    },
+    {
+      "start": 140,
+      "end": 149,
+      "speaker": "Guest",
+      "text": "The secret is to start each short clip with a question or a surprising statement from the guest."
+    },
+    {
+      "start": 150,
+      "end": 159,
+      "speaker": "Guest",
+      "text": "We publish three short clips from every podcast episode and track which clips bring website visitors."
+    },
+    {
+      "start": 160,
+      "end": 169,
+      "speaker": "Host",
+      "text": "Which marketing channels have brought the most enquiries for your business?"
+    },
+    {
+      "start": 170,
+      "end": 179,
+      "speaker": "Guest",
+      "text": "Podcast clips on social media brought new enquiries, especially when the clips included readable subtitles."
+    },
+    {
+      "start": 180,
+      "end": 189,
+      "speaker": "Host",
+      "text": "Turning to hiring. What should a founder look for when hiring the first employee?"
+    },
+    {
+      "start": 190,
+      "end": 199,
+      "speaker": "Guest",
+      "text": "Look for someone who communicates clearly, asks questions, and takes ownership of their work."
+    },
+    {
+      "start": 200,
+      "end": 209,
+      "speaker": "Guest",
+      "text": "Never hire someone without giving them a paid trial project that reflects the actual role."
+    },
+    {
+      "start": 210,
+      "end": 219,
+      "speaker": "Host",
+      "text": "How do you onboard new employees during their first month?"
+    },
+    {
+      "start": 220,
+      "end": 229,
+      "speaker": "Guest",
+      "text": "During onboarding, each new employee works alongside an experienced colleague and receives weekly feedback."
+    },
+    {
+      "start": 230,
+      "end": 239,
+      "speaker": "Guest",
+      "text": "Good onboarding helps new employees become independent without feeling that they cannot ask for help."
+    },
+    {
+      "start": 240,
+      "end": 249,
+      "speaker": "Host",
+      "text": "To wrap up, what advice would you give to listeners starting their own business?"
+    },
+    {
+      "start": 250,
+      "end": 259,
+      "speaker": "Guest",
+      "text": "Start with one customer problem, deliver excellent work, and use that feedback to improve your service."
+    },
+    {
+      "start": 260,
+      "end": 269,
+      "speaker": "Guest",
+      "text": "Consistency matters more than trying to launch every possible service at once."
+    },
+    {
+      "start": 270,
+      "end": 279,
+      "speaker": "Host",
+      "text": "Thank you for joining us, and thank you to everyone who listened to this episode."
+    },
+    {
+      "start": 280,
+      "end": 289,
+      "speaker": "Guest",
+      "text": "It was a pleasure, and I hope these lessons help other founders build sustainable businesses."
+    },
+    {
+      "start": 290,
+      "end": 299,
+      "speaker": "Host",
+      "text": "We will be back next week with another conversation about building a creative business."
+    }
+  ]
+}
