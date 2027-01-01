@@ -1,0 +1,444 @@
+{
+  "version": "1.0.0",
+  "duration": 299.0,
+  "segment_count": 30,
+  "youtube_chapters_ready": true,
+  "score_note": "Heuristic editorial score (0-100); not a prediction or measurement of audience retention.",
+  "chapters": [
+    {
+      "number": 1,
+      "start": 0,
+      "end": 60,
+      "timestamp": "00:00",
+      "title": "Introduction"
+    },
+    {
+      "number": 2,
+      "start": 60,
+      "end": 120,
+      "timestamp": "01:00",
+      "title": "Pricing, freelancer and client"
+    },
+    {
+      "number": 3,
+      "start": 120,
+      "end": 180,
+      "timestamp": "02:00",
+      "title": "Podcast, marketing and episode"
+    },
+    {
+      "number": 4,
+      "start": 180,
+      "end": 240,
+      "timestamp": "03:00",
+      "title": "Employee, hiring and look"
+    },
+    {
+      "number": 5,
+      "start": 240,
+      "end": 299.0,
+      "timestamp": "04:00",
+      "title": "Closing thoughts"
+    }
+  ],
+  "clips": [
+    {
+      "start": 60.0,
+      "end": 99.0,
+      "duration": 39.0,
+      "score": 79.0,
+      "title": "Let's talk about pricing. What is the biggest pricing mistake…",
+      "hook": "Let's talk about pricing. What is the biggest pricing mistake freelancers make?",
+      "reasons": [
+        "hook: mistake, biggest",
+        "question",
+        "explicit topic transition"
+      ],
+      "text": "Let's talk about pricing. What is the biggest pricing mistake freelancers make? Most freelancers price their work by the hour, but clients care about the business result. We switched to fixed project pricing and our revenue increased by 30 percent in six months. How did your existing clients react when you presented the new pricing?",
+      "id": "clip-01",
+      "rank": 1,
+      "chapter": 2,
+      "ffmpeg_args": [
+        "ffmpeg",
+        "-hide_banner",
+        "-n",
+        "-ss",
+        "60.000",
+        "-i",
+        "episode.mp4",
+        "-t",
+        "39.000",
+        "-vf",
+        "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        "examples/clip-01.mp4"
+      ],
+      "ffmpeg_command": "ffmpeg -hide_banner -n -ss 60.000 -i episode.mp4 -t 39.000 -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1 -map 0:v:0 -map '0:a:0?' -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart examples/clip-01.mp4"
+    },
+    {
+      "start": 120.0,
+      "end": 149.0,
+      "duration": 29.0,
+      "score": 52.7,
+      "title": "Moving on to marketing. Why does repurposing podcast episodes help…",
+      "hook": "Moving on to marketing. Why does repurposing podcast episodes help small businesses?",
+      "reasons": [
+        "question",
+        "explicit topic transition"
+      ],
+      "text": "Moving on to marketing. Why does repurposing podcast episodes help small businesses? Here's why one podcast episode can supply weeks of marketing content for a small business. The secret is to start each short clip with a question or a surprising statement from the guest.",
+      "id": "clip-02",
+      "rank": 2,
+      "chapter": 3,
+      "ffmpeg_args": [
+        "ffmpeg",
+        "-hide_banner",
+        "-n",
+        "-ss",
+        "120.000",
+        "-i",
+        "episode.mp4",
+        "-t",
+        "29.000",
+        "-vf",
+        "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        "examples/clip-02.mp4"
+      ],
+      "ffmpeg_command": "ffmpeg -hide_banner -n -ss 120.000 -i episode.mp4 -t 29.000 -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1 -map 0:v:0 -map '0:a:0?' -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart examples/clip-02.mp4"
+    },
+    {
+      "start": 180.0,
+      "end": 219.0,
+      "duration": 39.0,
+      "score": 50.9,
+      "title": "Turning to hiring. What should a founder look for when hiring the…",
+      "hook": "Turning to hiring. What should a founder look for when hiring the first employee?",
+      "reasons": [
+        "question",
+        "explicit topic transition"
+      ],
+      "text": "Turning to hiring. What should a founder look for when hiring the first employee? Look for someone who communicates clearly, asks questions, and takes ownership of their work. Never hire someone without giving them a paid trial project that reflects the actual role. How do you onboard new employees during their first month?",
+      "id": "clip-03",
+      "rank": 3,
+      "chapter": 4,
+      "ffmpeg_args": [
+        "ffmpeg",
+        "-hide_banner",
+        "-n",
+        "-ss",
+        "180.000",
+        "-i",
+        "episode.mp4",
+        "-t",
+        "39.000",
+        "-vf",
+        "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        "examples/clip-03.mp4"
+      ],
+      "ffmpeg_command": "ffmpeg -hide_banner -n -ss 180.000 -i episode.mp4 -t 39.000 -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1 -map 0:v:0 -map '0:a:0?' -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart examples/clip-03.mp4"
+    },
+    {
+      "start": 240.0,
+      "end": 279.0,
+      "duration": 39.0,
+      "score": 47.1,
+      "title": "To wrap up, what advice would you give to listeners starting their own…",
+      "hook": "To wrap up, what advice would you give to listeners starting their own business?",
+      "reasons": [
+        "question",
+        "explicit topic transition"
+      ],
+      "text": "To wrap up, what advice would you give to listeners starting their own business? Start with one customer problem, deliver excellent work, and use that feedback to improve your service. Consistency matters more than trying to launch every possible service at once. Thank you for joining us, and thank you to everyone who listened to this episode.",
+      "id": "clip-04",
+      "rank": 4,
+      "chapter": 5,
+      "ffmpeg_args": [
+        "ffmpeg",
+        "-hide_banner",
+        "-n",
+        "-ss",
+        "240.000",
+        "-i",
+        "episode.mp4",
+        "-t",
+        "39.000",
+        "-vf",
+        "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        "examples/clip-04.mp4"
+      ],
+      "ffmpeg_command": "ffmpeg -hide_banner -n -ss 240.000 -i episode.mp4 -t 39.000 -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1 -map 0:v:0 -map '0:a:0?' -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart examples/clip-04.mp4"
+    },
+    {
+      "start": 0.0,
+      "end": 39.0,
+      "duration": 39.0,
+      "score": 8.0,
+      "title": "Welcome everyone to the Small Studio Podcast, and today we discuss…",
+      "hook": "Welcome everyone to the Small Studio Podcast, and today we discuss running a creative studio with a small team.",
+      "reasons": [
+        "complete narrative window"
+      ],
+      "text": "Welcome everyone to the Small Studio Podcast, and today we discuss running a creative studio with a small team. Our guest founded a design studio five years ago and has worked with clients across several countries. When we opened the studio, every designer handled sales, project management, and client communication together. Tell us how the studio team shares responsibilities during a typical working week.",
+      "id": "clip-05",
+      "rank": 5,
+      "chapter": 1,
+      "ffmpeg_args": [
+        "ffmpeg",
+        "-hide_banner",
+        "-n",
+        "-ss",
+        "0.000",
+        "-i",
+        "episode.mp4",
+        "-t",
+        "39.000",
+        "-vf",
+        "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        "examples/clip-05.mp4"
+      ],
+      "ffmpeg_command": "ffmpeg -hide_banner -n -ss 0.000 -i episode.mp4 -t 39.000 -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1 -map 0:v:0 -map '0:a:0?' -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart examples/clip-05.mp4"
+    }
+  ],
+  "signals": [
+    {
+      "index": 2,
+      "start": 20.0,
+      "score": 0.8,
+      "boundary_score": 2.328,
+      "novelty": 0.664,
+      "question": true,
+      "topic_shift": false,
+      "reasons": [
+        "question"
+      ]
+    },
+    {
+      "index": 6,
+      "start": 60.0,
+      "score": 5.5,
+      "boundary_score": 5.78,
+      "novelty": 0.89,
+      "question": true,
+      "topic_shift": true,
+      "reasons": [
+        "hook: mistake, biggest",
+        "question",
+        "explicit topic transition"
+      ]
+    },
+    {
+      "index": 8,
+      "start": 80.0,
+      "score": 1.0,
+      "boundary_score": 1.419,
+      "novelty": 0.71,
+      "question": false,
+      "topic_shift": false,
+      "reasons": [
+        "specific figure"
+      ]
+    },
+    {
+      "index": 9,
+      "start": 90.0,
+      "score": 2.0,
+      "boundary_score": 2.249,
+      "novelty": 0.625,
+      "question": true,
+      "topic_shift": false,
+      "reasons": [
+        "question"
+      ]
+    },
+    {
+      "index": 12,
+      "start": 120.0,
+      "score": 3.2,
+      "boundary_score": 6.0,
+      "novelty": 1.0,
+      "question": true,
+      "topic_shift": true,
+      "reasons": [
+        "question",
+        "explicit topic transition"
+      ]
+    },
+    {
+      "index": 13,
+      "start": 130.0,
+      "score": 1.6,
+      "boundary_score": 1.674,
+      "novelty": 0.837,
+      "question": false,
+      "topic_shift": false,
+      "reasons": [
+        "hook: here's why"
+      ]
+    },
+    {
+      "index": 14,
+      "start": 140.0,
+      "score": 2.3,
+      "boundary_score": 1.588,
+      "novelty": 0.794,
+      "question": false,
+      "topic_shift": false,
+      "reasons": [
+        "hook: secret, surprising"
+      ]
+    },
+    {
+      "index": 16,
+      "start": 160.0,
+      "score": 2.0,
+      "boundary_score": 2.439,
+      "novelty": 0.72,
+      "question": true,
+      "topic_shift": false,
+      "reasons": [
+        "question"
+      ]
+    },
+    {
+      "index": 18,
+      "start": 180.0,
+      "score": 3.2,
+      "boundary_score": 6.0,
+      "novelty": 1.0,
+      "question": true,
+      "topic_shift": true,
+      "reasons": [
+        "question",
+        "explicit topic transition"
+      ]
+    },
+    {
+      "index": 20,
+      "start": 200.0,
+      "score": 1.6,
+      "boundary_score": 1.612,
+      "novelty": 0.806,
+      "question": false,
+      "topic_shift": false,
+      "reasons": [
+        "hook: never"
+      ]
+    },
+    {
+      "index": 21,
+      "start": 210.0,
+      "score": 2.0,
+      "boundary_score": 2.727,
+      "novelty": 0.864,
+      "question": true,
+      "topic_shift": true,
+      "reasons": [
+        "question",
+        "vocabulary shift"
+      ]
+    },
+    {
+      "index": 24,
+      "start": 240.0,
+      "score": 3.2,
+      "boundary_score": 5.877,
+      "novelty": 0.938,
+      "question": true,
+      "topic_shift": true,
+      "reasons": [
+        "question",
+        "explicit topic transition"
+      ]
+    }
+  ],
+  "warnings": []
+}
